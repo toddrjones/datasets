@@ -386,6 +386,9 @@ Skip to: [Time Use](#time-use), [Crime](#crime), [US Censuses and Economic Histo
 
 - [Facebook Social Connectedness Index (SCI)](https://ai.meta.com/ai-for-good/datasets/social-connectedness-index/) - county-to-county connectedness
   - Based on Facebook friendships. Also country-to-country and other subnational links.
+- [Public follower concentration by platform](https://famemetric.com/en/research/follower-concentration?via=fm-datasets-catalog) - Summary of how public follower counts are distributed across selected Instagram accounts, X accounts, and Facebook pages.
+  - Dates: November 2026; Access: Public, with a [12-row CSV](https://famemetric.com/data/research/follower-concentration.csv).
+  - Each row represents a platform and cutoff. It includes the sampled and leading account counts, their summed followers, and the resulting share. Samples and observation windows differ by platform. The shares describe observed follower counts within each sample.
 
 ---
 
