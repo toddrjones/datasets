@@ -477,6 +477,9 @@ Lidar
 - [World Macro-Financial Dataset](https://acamous.github.io/macro_financial_dataset/) - Data for many countries on credit, GDP, equity prices, bond yields and consumer prices
   - Years: 1950-2025; 49 countries; Frequency: quarterly
   - From [World Cycles Revisited: Diverging Trends in Prices and Quantities](https://www.banque-france.fr/en/publications-and-statistics/publications/world-cycles-revisited-diverging-trends-prices-and-quantities)
+- [Central Bank Exchange Rates](https://github.com/AllRates-Today/central-bank-exchange-rates) - Official exchange rates from 141 central banks and 68 tax and customs authorities
+  - Years: 1914-present, start year varies by institution; Access: free account (API key), then bulk CSV on Hugging Face
+  - Unit of observation: institution, date and currency pair. Links to other country-level data by ISO 4217 currency code
 
 ---
 
