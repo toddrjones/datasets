@@ -353,6 +353,7 @@ Skip to: [Time Use](#time-use), [Crime](#crime), [US Censuses and Economic Histo
 - [Government Revenue Dataset](https://www.wider.unu.edu/project/grd-government-revenue-dataset) - government revenue and tax data for nearly 200 countries
 - [Economic Transformation Database](https://www.wider.unu.edu/project/etd-economic-transformation-database) - time series employment and productivity data by sector for 50+ developing countries
 - [The Humanitarian Data Exchange](https://data.humdata.org/) - huge data exchange for humanitarian data
+- [World Flows](https://worldflows.org/data) - free CSV downloads of daily ship transits through 28 straits and canals since 2019 (by ship type), daily port calls for about 2,000 ports since 2024, and monthly goods trade between countries since 2024; no sign-in
 
 ---
 
