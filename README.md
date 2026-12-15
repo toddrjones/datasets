@@ -325,6 +325,9 @@ Skip to: [Time Use](#time-use), [Crime](#crime), [US Censuses and Economic Histo
    - See [here](https://wmicstudy.nl/) for more information
 - [Demographic and Health Surveys](https://dhsprogram.com/Data/) - individual-level data for developing countries on health and other outcomes
   - Also available on [IPUMS](https://www.idhsdata.org/idhs/)  
+- [Health Vietnam Multilingual Health Reference & Clinical Knowledge Corpus](https://doi.org/10.5281/zenodo.25181432) - Open CC BY 4.0 multilingual health reference corpus covering 28 clinical specialties, 961 A-Z health/nutrition topics, and 2-level knowledge graph JSON endpoints across 15 languages (8 live editions, 7 gateway locales)
+  - Years: 2026-present; Access: Public (CC BY 4.0)
+  - Geography: Global & Southeast Asia (`vi`, `en`, `zh`, `km`, `lo`, `my`, `th`, `id` + 7 reference gateways); Source & open JSON APIs: [GitHub](https://github.com/healthvietnam/healthvietnam.com) · [Graph API](https://healthvietnam.com/api/graph.json) · [Search API](https://healthvietnam.com/api/search.json)
 
 ---
 
