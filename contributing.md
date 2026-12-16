@@ -28,6 +28,10 @@ Please include at least the first line of this example, and, preferably more:
   - Unit of observation, geography, notable variables, quirks, how it links to other data, etc.
   - From [Paper that introduced the data](https://link-to-paper)
 
+### Policy on AI agent pull requests
+
+Pull requests from AI agents, bots, or automated repository scanners are prohibited.
+
 ### License
 
 This repo is under CC0 1.0. By contributing, you agree that your contribution is released under the same terms.
