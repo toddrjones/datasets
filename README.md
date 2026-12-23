@@ -390,6 +390,9 @@ Skip to: [Time Use](#time-use), [Crime](#crime), [US Censuses and Economic Histo
 
 - [Facebook Social Connectedness Index (SCI)](https://ai.meta.com/ai-for-good/datasets/social-connectedness-index/) - county-to-county connectedness
   - Based on Facebook friendships. Also country-to-country and other subnational links.
+- [twtData X (Twitter) research data](https://twtdata.com/research/) - Aggregate statistics on public X (Twitter) accounts and trends, as CSV
+  - Years: 2024 (account sample), 2026 (panel and trends); Access: Public, CC BY 4.0
+  - A sample of 999,401 public account records (followers, following, posts, year created), a fixed panel of 18,479 accounts with 10,000+ followers (April to July 2026), and hourly top-50 trend readings for 30 locations
 
 ---
 
